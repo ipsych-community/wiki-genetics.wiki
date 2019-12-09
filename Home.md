@@ -37,3 +37,8 @@ Remember that this is a public space, make sure not to disclose any information 
 
 - for complex analyses (all main ones basically), it would be good to work within teams (of e.g. two people)
 
+### Help
+
+- [Documenting your project with wikis](https://help.github.com/en/github/building-a-strong-community/documenting-your-project-with-wikis)
+
+- [Getting started with writing and formatting on GitHub](https://help.github.com/en/github/writing-on-github/getting-started-with-writing-and-formatting-on-github)
