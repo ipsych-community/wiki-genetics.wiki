@@ -1,6 +1,6 @@
 ### Welcome to the iPSYCH community wiki!
 
-This is wiki aims at gathering and building knowledge about best practices for genetic analyses, particularly of the iPSYCH data.
+This wiki aims at gathering and building knowledge about best practices for genetic analyses, particularly of the iPSYCH data.
 
 Learn more about iPSYCH there: https://ipsych.dk/en/.
 
@@ -29,11 +29,11 @@ Remember that this is a public space, make sure not to disclose any information 
 
 - be nice with others and welcoming to new contributors
 
-- always open a new issue when you think about missing information (it does *not* have to be you that add )
+- always open a new issue when you think about missing information (it does *not* have to be you that add the missing information afterwards)
 
 - each page should have is own corresponding issue
 
-- split the issues and pages as much as possible, e.g. making a GWAS using PLINK and making a GWAS using BOLT are two different issues pages
+- split the issues and pages as much as possible, e.g. making a GWAS using PLINK and making a GWAS using BOLT are two different issues and pages
 
 - for complex analyses (all main ones basically), it would be good to work within teams (of e.g. two people)
 
